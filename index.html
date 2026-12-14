@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="InmueblesData Pro 2026: plataforma privada de investigación, consulta y análisis de oportunidades inmobiliarias en la República Argentina.">
+  <title>InmueblesData Pro 2026 | Inteligencia y Análisis Inmobiliario</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#inicio" aria-current="page">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" role="img" aria-label="Logotipo InmueblesData Pro 2026">
+          <title>InmueblesData Pro 2026</title>
+          <rect width="64" height="64" rx="14" fill="#0f172a"/>
+          <path d="M16 33 L32 18 L48 33 V48 H37 V36 H27 V48 H16 Z" fill="none" stroke="#f8fafc" stroke-width="3.5" stroke-linejoin="round"/>
+          <circle cx="48" cy="18" r="5" fill="#38bdf8"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">InmueblesData Pro</span>
+          <span class="brand-badge">2026</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Principal">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="6" x2="20" y2="6"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="18" x2="20" y2="18"/>
+          </svg>
+          <span>Menú</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#proposito">Propósito</a></li>
+          <li><a href="#funcionalidades">Funcionalidades</a></li>
+          <li><a href="#funcionamiento">Cómo funciona</a></li>
+          <li><a href="#integracion">Integración API</a></li>
+          <li><a href="#contacto">Identificación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Plataforma Privada de Análisis Inmobiliario · Argentina
+          </p>
+          <h1>Investigación, consulta y análisis estructurado del mercado inmobiliario</h1>
+          <p class="lead">
+            <strong>InmueblesData Pro 2026</strong> es una plataforma privada orientada a la investigación técnica de publicaciones inmobiliarias, normalización de atributos, comparación objetiva por zona y detección de oportunidades comerciales en la República Argentina.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#funcionalidades">Explorar funcionalidades</a>
+            <a class="btn btn-secondary" href="#funcionamiento">Ver arquitectura de uso</a>
+          </div>
+          <dl class="hero-metrics" aria-label="Alcance técnico de la plataforma">
+            <div class="metric-item">
+              <dt>Cobertura</dt>
+              <dd>CABA, GBA e Interior</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Uso</dt>
+              <dd>Análisis privado interno</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Protocolo</dt>
+              <dd>OAuth 2.0 / HTTPS</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-panel" aria-label="Vista conceptual del tablero analítico">
+          <div class="panel-header">
+            <span class="panel-title">Módulo de Evaluación Comparativa</span>
+            <span class="panel-chip">Modelo conceptual</span>
+          </div>
+          <div class="panel-filters" aria-hidden="true">
+            <span>Localidad: CABA / Zona Norte / Interior</span>
+            <span>Operación: Venta / Alquiler</span>
+            <span>Filtros: m² · Ambientes · Cochera</span>
+          </div>
+          <div class="panel-cards">
+            <div class="mini-card">
+              <span class="mini-kicker">Normalización</span>
+              <strong>Unificación de superficies, moneda y tipología</strong>
+              <p>Estandarización automática de metros cuadrados, hectáreas y valores por m².</p>
+            </div>
+            <div class="mini-card">
+              <span class="mini-kicker">Deduplicación</span>
+              <strong>Control de avisos repetidos entre fuentes</strong>
+              <p>Identificación de publicaciones equivalentes para evitar análisis duplicados.</p>
+            </div>
+            <div class="mini-card">
+              <span class="mini-kicker">Seguimiento</span>
+              <strong>Evaluación comparativa por zona geográfica</strong>
+              <p>Ordenamiento por relación precio-superficie y cumplimiento de requisitos.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROPÓSITO -->
+    <section class="section section-alt" id="proposito">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Propósito de la aplicación</p>
+          <h2>Ordenar información inmobiliaria dispersa en criterios comparables</h2>
+          <p class="section-desc">
+            El mercado inmobiliario argentino concentra miles de publicaciones distribuidas en múltiples plataformas con formatos heterogéneos. InmueblesData Pro 2026 centraliza la investigación bajo reglas técnicas uniformes para facilitar el estudio de mercado sin procesos manuales repetitivos.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <h3>Uso Privado y Enfoque Analítico</h3>
+            <p>
+              La herramienta opera exclusivamente como entorno privado de investigación y apoyo analítico. No funciona como portal público de avisos clasificados ni comercializa datos de terceros.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <h3>Transparencia de Datos</h3>
+            <p>
+              Cada análisis conserva la trazabilidad hacia la publicación de origen, diferenciando tipología, ubicación declarada, condiciones físicas y modalidad de comercialización.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <h3>Resiliencia y Cumplimiento</h3>
+            <p>
+              La arquitectura aplica control de frecuencia de consultas, almacenamiento en caché temporal e integración mediante APIs oficiales y credenciales autorizadas cuando corresponden.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUNCIONALIDADES -->
+    <section class="section" id="funcionalidades">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Capacidades principales</p>
+          <h2>Funcionalidades diseñadas para análisis inmobiliario de precisión</h2>
+          <p class="section-desc">
+            Siete módulos orientados a transformar búsquedas complejas en matrices claras de evaluación técnica y comercial.
+          </p>
+        </div>
+
+        <ul class="features-grid">
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <h3>Investigación de publicaciones inmobiliarias</h3>
+            <p>Consulta estructurada de inmuebles urbanos y rurales publicados para venta o alquiler, verificando vigencia y coherencia de atributos declarados.</p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/>
+                <circle cx="12" cy="11" r="2.2"/>
+              </svg>
+            </div>
+            <h3>Búsqueda por localidades y zonas geográficas</h3>
+            <p>Segmentación precisa por provincia, departamento, partido, barrio y corredores específicos de CABA, GBA e interior de Argentina.</p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+              </svg>
+            </div>
+            <h3>Filtros por precio y características</h3>
+            <p>Validación estricta por presupuesto máximo, ambientes, dormitorios, baños, superficie cubierta/descubierta, cochera, exterior y aptitud de crédito.</p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+                <polyline points="16 7 22 7 22 13"/>
+              </svg>
+            </div>
+            <h3>Identificación de oportunidades comerciales</h3>
+            <p>Detección de inmuebles subvaluados respecto a la mediana zonal en USD/m² o USD/Ha, señalando variaciones relevantes frente a comparables.</p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="7" height="16" rx="1"/>
+                <rect x="14" y="4" width="7" height="16" rx="1"/>
+              </svg>
+            </div>
+            <h3>Comparación de propiedades</h3>
+            <p>Evaluación lado a lado mediante puntaje objetivo basado en ubicación, relación precio-superficie, distribución funcional y gastos de cierre.</p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <line x1="3" y1="9" x2="21" y2="9"/>
+                <line x1="9" y1="21" x2="9" y2="9"/>
+              </svg>
+            </div>
+            <h3>Organización y análisis de publicaciones</h3>
+            <p>Deduplicación de avisos equivalentes, limpieza de anomalías de carga y generación de resúmenes ejecutivos estructurados para revisión interna.</p>
+          </li>
+
+          <li class="feature-card feature-card-wide">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"/>
+                <circle cx="18" cy="6" r="3"/>
+                <circle cx="12" cy="18" r="3"/>
+                <line x1="8.5" y1="7.5" x2="10.5" y2="15.5"/>
+                <line x1="15.5" y1="7.5" x2="13.5" y2="15.5"/>
+              </svg>
+            </div>
+            <h3>Integración con diferentes fuentes inmobiliarias</h3>
+            <p>Arquitectura modular preparada para consultar fuentes públicas y conectarse mediante interfaces oficiales autenticadas (como la API de Mercado Libre Developers bajo protocolo OAuth 2.0, actualmente en proceso de habilitación) manteniendo aislamiento ante indisponibilidad de cualquier origen.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="section section-alt" id="funcionamiento">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Cómo funciona</p>
+          <h2>Flujo técnico en cuatro etapas auditables</h2>
+          <p class="section-desc">
+            Cada consulta sigue un pipeline determinístico que prioriza la calidad del dato, la regulación de solicitudes y la trazabilidad completa.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Definición de parámetros</h3>
+            <p>Se establecen localidad, tipo de propiedad, rango de precios en USD o ARS, superficie mínima y requisitos excluyentes.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Consulta controlada por fuente</h3>
+            <p>Las solicitudes se regulan mediante limitación de tasa por dominio, caché temporal y verificación de estado para evitar sobrecargas.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Normalización y deduplicación</h3>
+            <p>Los registros se homogeneizan por ubicación y unidad de medida, descartando publicaciones inconsistentes o repetidas entre fuentes.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num" aria-hidden="true">04</span>
+            <h3>Comparación y reporte privado</h3>
+            <p>Se calculan métricas estadísticas zonales (mediana, promedio USD/m² o USD/Ha) y tablas comparativas para toma de decisiones internas.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- INTEGRACIÓN MERCADO LIBRE DEVELOPERS -->
+    <section class="section" id="integracion">
+      <div class="container integration-box">
+        <div>
+          <p class="section-kicker">Integración técnica y cumplimiento</p>
+          <h2>Alineación con Mercado Libre Developers</h2>
+          <p class="section-desc">
+            Esta página pública documenta la identidad y el propósito de <strong>InmueblesData Pro 2026</strong> como respaldo del registro de aplicación privada en el ecosistema de <strong>Mercado Libre Developers (Argentina)</strong>.
+          </p>
+        </div>
+        <ul class="compliance-list">
+          <li>
+            <strong>Finalidad de la integración:</strong> consulta privada de categorías inmobiliarias (<code>MLA1459</code>), ubicaciones oficiales y resultados de búsqueda estructurados con fines de análisis interno de mercado.
+          </li>
+          <li>
+            <strong>Estado actual de verificación:</strong> cliente de API diseñado bajo protocolo oficial OAuth 2.0 (<code>Authorization: Bearer</code>); pendiente de habilitación y validación operativa con credenciales aprobadas de la aplicación.
+          </li>
+          <li>
+            <strong>Privacidad y protección de datos:</strong> no se almacenan ni exponen credenciales, contraseñas ni información personal en este sitio ni en repositorios públicos.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- IDENTIFICACIÓN / CONTACTO -->
+    <section class="section section-alt" id="contacto">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Identificación del proyecto</p>
+          <h2>Información general y referencia pública</h2>
+        </div>
+
+        <dl class="info-grid">
+          <div class="info-card">
+            <dt>Nombre de la aplicación</dt>
+            <dd>InmueblesData Pro 2026</dd>
+          </div>
+          <div class="info-card">
+            <dt>Alcance geográfico</dt>
+            <dd>República Argentina</dd>
+          </div>
+          <div class="info-card">
+            <dt>Naturaleza del servicio</dt>
+            <dd>Herramienta privada de investigación y análisis inmobiliario</dd>
+          </div>
+          <div class="info-card">
+            <dt>Repositorio de presentación</dt>
+            <dd>
+              <a href="https://github.com/10-Joe/inmueblesdata-pro-presentacion" rel="noopener noreferrer">
+                github.com/10-Joe/inmueblesdata-pro-presentacion
+              </a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>InmueblesData Pro 2026</strong> · Plataforma privada de análisis inmobiliario.</p>
+      <p class="footer-note">Página informativa de presentación técnica. No opera como portal comercial público.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
